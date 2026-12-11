@@ -1,7 +1,7 @@
 package com.serilum.automaticoperator;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.automaticoperator.forge.config.IntegrateForgeConfig;
 import com.serilum.automaticoperator.forge.events.ForgeWorldJoinEvent;
 import com.serilum.automaticoperator.util.Reference;
